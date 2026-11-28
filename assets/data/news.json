@@ -1,21 +1,33 @@
 {
- "updated": "2026-11-28T13:09:34.914411+00:00",
+ "updated": "2026-11-28T20:59:40.322982+00:00",
  "m365": {
   "status": "Available",
-  "checked": "2026-11-28T13:09:34.953997+00:00",
+  "checked": "2026-11-28T20:59:40.376119+00:00",
   "link": "https://status.cloud.microsoft/"
  },
  "aws": {
   "status": "2 open events",
   "link": "https://health.aws.amazon.com/health/status",
-  "checked": "2026-11-28T13:09:34.914411+00:00"
+  "checked": "2026-11-28T20:59:40.322982+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
-  "checked": "2026-11-28T13:09:34.914411+00:00"
+  "checked": "2026-11-28T20:59:40.322982+00:00"
  },
  "items": [
+  {
+   "title": "College Board confirms data breach after unauthorized password changes",
+   "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+   "source": "BleepingComputer",
+   "date": "2026-11-28T17:45:59+00:00"
+  },
+  {
+   "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+   "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+   "source": "BleepingComputer",
+   "date": "2026-11-28T15:32:49+00:00"
+  },
   {
    "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
    "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
@@ -57,18 +69,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
    "source": "BleepingComputer",
    "date": "2026-11-27T15:09:40+00:00"
-  },
-  {
-   "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-   "link": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-   "source": "BleepingComputer",
-   "date": "2026-11-27T15:00:10+00:00"
-  },
-  {
-   "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
-   "link": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
-   "source": "BleepingComputer",
-   "date": "2026-11-27T14:22:06+00:00"
   },
   {
    "title": "'God Mode' Flaws Could Wreak Border-Control Havoc",
