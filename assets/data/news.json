@@ -1,21 +1,27 @@
 {
- "updated": "2026-11-29T02:12:08.088379+00:00",
+ "updated": "2026-11-29T10:34:07.336045+00:00",
  "m365": {
   "status": "Available",
-  "checked": "2026-11-29T02:12:08.123983+00:00",
+  "checked": "2026-11-29T10:34:07.513117+00:00",
   "link": "https://status.cloud.microsoft/"
  },
  "aws": {
   "status": "2 open events",
   "link": "https://health.aws.amazon.com/health/status",
-  "checked": "2026-11-29T02:12:08.088379+00:00"
+  "checked": "2026-11-29T10:34:07.336045+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
-  "checked": "2026-11-29T02:12:08.088379+00:00"
+  "checked": "2026-11-29T10:34:07.336045+00:00"
  },
  "items": [
+  {
+   "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+   "link": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+   "source": "SecurityWeek",
+   "date": "2026-11-29T08:30:58+00:00"
+  },
   {
    "title": "College Board confirms data breach after unauthorized password changes",
    "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
@@ -135,12 +141,6 @@
    "link": "https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/",
    "source": "SecurityWeek",
    "date": "2026-11-26T17:06:55+00:00"
-  },
-  {
-   "title": "Critical Juniper Session Smart Conductor Flaw Exploited in Attacks",
-   "link": "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
-   "source": "SecurityWeek",
-   "date": "2026-11-26T13:04:06+00:00"
   },
   {
    "title": "Cyprus Becomes Espionage Target for Iranian Hackers",
