@@ -1,38 +1,158 @@
 {
- "updated": "2026-11-30T11:45:42.578501+00:00",
+ "updated": "2026-12-01T02:24:42.732880+00:00",
  "m365": {
   "status": "Available",
-  "checked": "2026-11-30T11:45:42.764446+00:00",
+  "checked": "2026-12-01T02:24:42.849635+00:00",
   "link": "https://status.cloud.microsoft/"
  },
  "aws": {
   "status": "2 open events",
   "link": "https://health.aws.amazon.com/health/status",
-  "checked": "2026-11-30T11:45:42.578501+00:00"
+  "checked": "2026-12-01T02:24:42.732880+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
-  "checked": "2026-11-30T11:45:42.578501+00:00"
+  "checked": "2026-12-01T02:24:42.732880+00:00"
  },
  "items": [
   {
-   "title": "Com group leader gets 14.5 years for blackmailing young girls",
-   "link": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
+   "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
    "source": "BleepingComputer",
-   "date": "2026-11-30T11:24:10+00:00"
+   "date": "2026-11-30T23:16:29+00:00"
   },
   {
-   "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
-   "link": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+   "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
+   "link": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
+   "source": "Dark Reading",
+   "date": "2026-11-30T22:09:52+00:00"
+  },
+  {
+   "title": "Turnitin confirms student data exposed in education platform breach",
+   "link": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+   "source": "BleepingComputer",
+   "date": "2026-11-30T21:26:26+00:00"
+  },
+  {
+   "title": "The CISO's Evolving Role: From Risk to Resilience",
+   "link": "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience",
+   "source": "Dark Reading",
+   "date": "2026-11-30T20:48:18+00:00"
+  },
+  {
+   "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+   "link": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+   "source": "BleepingComputer",
+   "date": "2026-11-30T20:18:59+00:00"
+  },
+  {
+   "title": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
+   "link": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
+   "source": "Dark Reading",
+   "date": "2026-11-30T19:36:32+00:00"
+  },
+  {
+   "title": "The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights",
+   "link": "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026",
+   "source": "Dark Reading",
+   "date": "2026-11-30T19:15:23+00:00"
+  },
+  {
+   "title": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
+   "link": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
+   "source": "SecurityWeek",
+   "date": "2026-11-30T18:55:41+00:00"
+  },
+  {
+   "title": "\u20184HTTP2SHELL\u2019 Cacti Vulnerability Exploited in Attacks",
+   "link": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
+   "source": "SecurityWeek",
+   "date": "2026-11-30T18:38:45+00:00"
+  },
+  {
+   "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
+   "link": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
+   "source": "SecurityWeek",
+   "date": "2026-11-30T18:27:07+00:00"
+  },
+  {
+   "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+   "link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
    "source": "The Hacker News",
-   "date": "2026-11-30T10:43:14+00:00"
+   "date": "2026-11-30T17:53:41+00:00"
   },
   {
-   "title": "RuneScape dev discloses breach, warns players to change passwords",
-   "link": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+   "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+   "link": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+   "source": "The Hacker News",
+   "date": "2026-11-30T16:38:52+00:00"
+  },
+  {
+   "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
    "source": "BleepingComputer",
-   "date": "2026-11-30T10:10:14+00:00"
+   "date": "2026-11-30T16:20:14+00:00"
+  },
+  {
+   "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+   "link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+   "source": "The Hacker News",
+   "date": "2026-11-30T16:02:56+00:00"
+  },
+  {
+   "title": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
+   "link": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
+   "source": "Dark Reading",
+   "date": "2026-11-30T15:48:50+00:00"
+  },
+  {
+   "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+   "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+   "source": "The Hacker News",
+   "date": "2026-11-30T15:16:38+00:00"
+  },
+  {
+   "title": "AI agents can cut security corners\u2014and you wouldn\u2019t even notice",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+   "source": "BleepingComputer",
+   "date": "2026-11-30T15:01:11+00:00"
+  },
+  {
+   "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+   "source": "BleepingComputer",
+   "date": "2026-11-30T13:08:08+00:00"
+  },
+  {
+   "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+   "link": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+   "source": "The Hacker News",
+   "date": "2026-11-30T12:23:02+00:00"
+  },
+  {
+   "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+   "link": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+   "source": "The Hacker News",
+   "date": "2026-11-30T12:04:14+00:00"
+  },
+  {
+   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "source": "CISA",
+   "date": "2026-11-30T12:00:00+00:00"
+  },
+  {
+   "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+   "source": "CISA",
+   "date": "2026-11-30T12:00:00+00:00"
+  },
+  {
+   "title": "Quantum and Cybersecurity \u2013 Everything You Wanted to Know, but Were Afraid to Ask",
+   "link": "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/",
+   "source": "SecurityWeek",
+   "date": "2026-11-30T12:00:00+00:00"
   },
   {
    "title": "Boston Scientific Data Breach Exposes 177,000 People",
@@ -41,28 +161,10 @@
    "date": "2026-11-30T10:02:45+00:00"
   },
   {
-   "title": "easyDNS data breach exposes customer personal info, AWS keys",
-   "link": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-   "source": "BleepingComputer",
-   "date": "2026-11-30T08:53:56+00:00"
-  },
-  {
-   "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-   "link": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-   "source": "The Hacker News",
-   "date": "2026-11-30T08:51:11+00:00"
-  },
-  {
    "title": "UK\u2019s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
    "link": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
    "source": "SecurityWeek",
    "date": "2026-11-30T08:22:53+00:00"
-  },
-  {
-   "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-   "link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-   "source": "The Hacker News",
-   "date": "2026-11-30T05:46:07+00:00"
   },
   {
    "title": "Defending against ARTEX with Microsoft Perception",
@@ -71,118 +173,16 @@
    "date": "2026-11-29T18:15:41+00:00"
   },
   {
-   "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-   "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-   "source": "BleepingComputer",
-   "date": "2026-11-29T15:16:42+00:00"
-  },
-  {
-   "title": "Webz.io launches self-service dark web APIs with free monthly credits",
-   "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-   "source": "BleepingComputer",
-   "date": "2026-11-29T14:20:29+00:00"
-  },
-  {
-   "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
-   "link": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
-   "source": "SecurityWeek",
-   "date": "2026-11-29T08:30:58+00:00"
-  },
-  {
-   "title": "College Board confirms data breach after unauthorized password changes",
-   "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-   "source": "BleepingComputer",
-   "date": "2026-11-28T17:45:59+00:00"
-  },
-  {
-   "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-   "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-   "source": "The Hacker News",
-   "date": "2026-11-28T08:08:11+00:00"
-  },
-  {
-   "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-   "link": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-   "source": "The Hacker News",
-   "date": "2026-11-27T16:36:11+00:00"
-  },
-  {
-   "title": "Matters.AI Lands India\u2019s Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
+   "title": "Matters.AI Lands India's Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
    "link": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
    "source": "Dark Reading",
    "date": "2026-11-27T15:27:20+00:00"
-  },
-  {
-   "title": "'God Mode' Flaws Could Wreak Border-Control Havoc",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc",
-   "source": "Dark Reading",
-   "date": "2026-11-27T14:00:00+00:00"
-  },
-  {
-   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-   "source": "CISA",
-   "date": "2026-11-27T12:00:00+00:00"
-  },
-  {
-   "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-   "link": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-   "source": "The Hacker News",
-   "date": "2026-11-27T11:49:34+00:00"
-  },
-  {
-   "title": "In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities",
-   "link": "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
-   "source": "SecurityWeek",
-   "date": "2026-11-27T11:00:00+00:00"
-  },
-  {
-   "title": "100,000 Potentially Impacted by Colorado Data Breach",
-   "link": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/",
-   "source": "SecurityWeek",
-   "date": "2026-11-27T09:30:54+00:00"
-  },
-  {
-   "title": "Hex Package Manager Warns of Potential Data Breach",
-   "link": "https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/",
-   "source": "SecurityWeek",
-   "date": "2026-11-27T07:44:49+00:00"
-  },
-  {
-   "title": "Cyprus Becomes Espionage Target for Iranian Hackers",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers",
-   "source": "Dark Reading",
-   "date": "2026-11-26T08:00:00+00:00"
   },
   {
    "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
    "source": "Microsoft Security Blog",
    "date": "2026-11-25T18:09:06+00:00"
-  },
-  {
-   "title": "Microsoft named a Leader in the 2026 Gartner\u00ae Magic Quadrant\u2122 for Email Security",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/11/25/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-email-security/",
-   "source": "Microsoft Security Blog",
-   "date": "2026-11-25T17:15:00+00:00"
-  },
-  {
-   "title": "Attackers Target .NET Developers With Poisoned Job Assessments",
-   "link": "https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments",
-   "source": "Dark Reading",
-   "date": "2026-11-25T15:48:04+00:00"
-  },
-  {
-   "title": "It's a Bot World. We're Just Living in It",
-   "link": "https://www.darkreading.com/cyber-risk/bot-world-just-living",
-   "source": "Dark Reading",
-   "date": "2026-11-25T15:20:27+00:00"
-  },
-  {
-   "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-   "source": "CISA",
-   "date": "2026-11-25T12:00:00+00:00"
   },
   {
    "title": "CTO of \u2018RansomwareHelp\u2019 Indicted for Wire Fraud",
