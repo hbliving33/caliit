@@ -1,44 +1,170 @@
 {
- "updated": "2026-12-01T21:22:17.931502+00:00",
+ "updated": "2026-12-02T17:30:52.103118+00:00",
  "m365": {
   "status": "Available",
-  "checked": "2026-12-01T21:22:18.072704+00:00",
+  "checked": "2026-12-02T17:30:52.168422+00:00",
   "link": "https://status.cloud.microsoft/"
  },
  "aws": {
   "status": "2 open events",
   "link": "https://health.aws.amazon.com/health/status",
-  "checked": "2026-12-01T21:22:17.931502+00:00"
+  "checked": "2026-12-02T17:30:52.103118+00:00"
  },
  "wasabi": {
   "status": "Service Under Maintenance",
   "link": "https://status.wasabi.com/",
-  "checked": "2026-12-01T21:22:17.931502+00:00"
+  "checked": "2026-12-02T17:30:52.103118+00:00"
  },
  "items": [
   {
-   "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
-   "link": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+   "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
    "source": "BleepingComputer",
-   "date": "2026-12-01T20:35:25+00:00"
+   "date": "2026-12-02T17:18:56+00:00"
   },
   {
-   "title": "UK probes suspected AI-powered cyberattack on pensions department",
-   "link": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+   "title": "pCloud confirms hackers accessed encrypted password vaults",
+   "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
    "source": "BleepingComputer",
-   "date": "2026-12-01T19:59:41+00:00"
+   "date": "2026-12-02T16:06:23+00:00"
   },
   {
-   "title": "Canada says AI-driven attack breached its export permit system",
-   "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
-   "source": "BleepingComputer",
-   "date": "2026-12-01T18:07:57+00:00"
+   "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+   "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+   "source": "The Hacker News",
+   "date": "2026-12-02T15:30:43+00:00"
   },
   {
-   "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
-   "link": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+   "title": "Lawmakers Probe Data Security at ID Verification Firms",
+   "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+   "source": "Krebs on Security",
+   "date": "2026-12-02T15:17:48+00:00"
+  },
+  {
+   "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+   "link": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+   "source": "The Hacker News",
+   "date": "2026-12-02T14:57:04+00:00"
+  },
+  {
+   "title": "Artex Flaw Turns Websites into Platforms for Attacker Commands",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
+   "source": "Dark Reading",
+   "date": "2026-12-02T14:46:10+00:00"
+  },
+  {
+   "title": "Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model",
+   "link": "https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/",
+   "source": "SecurityWeek",
+   "date": "2026-12-02T14:40:38+00:00"
+  },
+  {
+   "title": "Mint Security Emerges From Stealth With $35 Million in Funding",
+   "link": "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/",
+   "source": "SecurityWeek",
+   "date": "2026-12-02T14:24:38+00:00"
+  },
+  {
+   "title": "2026 CISO Salary Report: Company Size Matters More Than AI",
+   "link": "https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/",
+   "source": "SecurityWeek",
+   "date": "2026-12-02T14:00:00+00:00"
+  },
+  {
+   "title": "Chrome 158 Update Patches 229 Vulnerabilities",
+   "link": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/",
+   "source": "SecurityWeek",
+   "date": "2026-12-02T13:59:24+00:00"
+  },
+  {
+   "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+   "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+   "source": "The Hacker News",
+   "date": "2026-12-02T13:30:23+00:00"
+  },
+  {
+   "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
+   "link": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
+   "source": "SecurityWeek",
+   "date": "2026-12-02T13:11:38+00:00"
+  },
+  {
+   "title": "WhatsApp blocks logins on iPhones running older iOS versions",
+   "link": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
    "source": "BleepingComputer",
-   "date": "2026-12-01T17:50:15+00:00"
+   "date": "2026-12-02T13:05:42+00:00"
+  },
+  {
+   "title": "Defense Critical Infrastructure Community Coordination Guide",
+   "link": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
+   "source": "CISA",
+   "date": "2026-12-02T12:00:00+00:00"
+  },
+  {
+   "title": "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones",
+   "link": "https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/",
+   "source": "SecurityWeek",
+   "date": "2026-12-02T11:50:57+00:00"
+  },
+  {
+   "title": "HPE warns of hardcoded credentials in Networking COP platform",
+   "link": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+   "source": "BleepingComputer",
+   "date": "2026-12-02T11:31:04+00:00"
+  },
+  {
+   "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+   "link": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+   "source": "The Hacker News",
+   "date": "2026-12-02T11:30:00+00:00"
+  },
+  {
+   "title": "FBI warns of scammers impersonating European venture capitalists",
+   "link": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+   "source": "BleepingComputer",
+   "date": "2026-12-02T10:16:28+00:00"
+  },
+  {
+   "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+   "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+   "source": "The Hacker News",
+   "date": "2026-12-02T09:26:17+00:00"
+  },
+  {
+   "title": "Google upgrades Android security and scam protection features",
+   "link": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+   "source": "BleepingComputer",
+   "date": "2026-12-02T08:54:02+00:00"
+  },
+  {
+   "title": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
+   "source": "Dark Reading",
+   "date": "2026-12-02T07:00:00+00:00"
+  },
+  {
+   "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+   "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+   "source": "The Hacker News",
+   "date": "2026-12-02T06:22:12+00:00"
+  },
+  {
+   "title": "Threat actors use AI-assisted framework to target Linux systems",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+   "source": "Microsoft Security Blog",
+   "date": "2026-12-01T22:34:57+00:00"
+  },
+  {
+   "title": "Canada Spots AI Threats to Government Networks",
+   "link": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
+   "source": "Dark Reading",
+   "date": "2026-12-01T21:33:10+00:00"
+  },
+  {
+   "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+   "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+   "source": "Dark Reading",
+   "date": "2026-12-01T21:09:18+00:00"
   },
   {
    "title": "Microsoft named a Leader in the first-ever Gartner\u00ae Magic Quadrant\u2122 for Integrated Security Operations Center Systems",
@@ -47,64 +173,10 @@
    "date": "2026-12-01T17:00:00+00:00"
   },
   {
-   "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
-   "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
-   "source": "The Hacker News",
-   "date": "2026-12-01T16:50:26+00:00"
-  },
-  {
-   "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-   "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-   "source": "The Hacker News",
-   "date": "2026-12-01T16:31:45+00:00"
-  },
-  {
-   "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
-   "link": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
-   "source": "BleepingComputer",
-   "date": "2026-12-01T16:10:33+00:00"
-  },
-  {
    "title": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems",
    "link": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
    "source": "Dark Reading",
    "date": "2026-12-01T15:42:30+00:00"
-  },
-  {
-   "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
-   "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
-   "source": "The Hacker News",
-   "date": "2026-12-01T15:40:23+00:00"
-  },
-  {
-   "title": "Why the Service Desk Must Rethink Identity Verification",
-   "link": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
-   "source": "BleepingComputer",
-   "date": "2026-12-01T15:01:11+00:00"
-  },
-  {
-   "title": "easyDNS Data Breach Impacts Customer Information",
-   "link": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
-   "source": "SecurityWeek",
-   "date": "2026-12-01T13:37:38+00:00"
-  },
-  {
-   "title": "Typo3 CMS Vulnerability Exploited in Attacks",
-   "link": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
-   "source": "SecurityWeek",
-   "date": "2026-12-01T13:27:50+00:00"
-  },
-  {
-   "title": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
-   "link": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
-   "source": "SecurityWeek",
-   "date": "2026-12-01T13:17:08+00:00"
-  },
-  {
-   "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-   "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-   "source": "The Hacker News",
-   "date": "2026-12-01T12:36:27+00:00"
   },
   {
    "title": "Nextgen Healthcare Mirth Connect",
@@ -119,82 +191,10 @@
    "date": "2026-12-01T12:00:00+00:00"
   },
   {
-   "title": "WAGO OS Linux",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
-   "source": "CISA",
-   "date": "2026-12-01T12:00:00+00:00"
-  },
-  {
-   "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
-   "link": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
-   "source": "The Hacker News",
-   "date": "2026-12-01T11:33:30+00:00"
-  },
-  {
-   "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
-   "link": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
-   "source": "SecurityWeek",
-   "date": "2026-12-01T11:22:16+00:00"
-  },
-  {
-   "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
-   "link": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
-   "source": "SecurityWeek",
-   "date": "2026-12-01T11:11:46+00:00"
-  },
-  {
-   "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
-   "link": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
-   "source": "SecurityWeek",
-   "date": "2026-12-01T10:59:57+00:00"
-  },
-  {
-   "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
-   "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
-   "source": "The Hacker News",
-   "date": "2026-12-01T10:23:27+00:00"
-  },
-  {
-   "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
-   "link": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
-   "source": "Dark Reading",
-   "date": "2026-11-30T23:02:20+00:00"
-  },
-  {
-   "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
-   "link": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
-   "source": "Dark Reading",
-   "date": "2026-11-30T22:09:52+00:00"
-  },
-  {
-   "title": "The CISO's Evolving Role: From Risk to Resilience",
-   "link": "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience",
-   "source": "Dark Reading",
-   "date": "2026-11-30T20:48:18+00:00"
-  },
-  {
-   "title": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
-   "link": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
-   "source": "Dark Reading",
-   "date": "2026-11-30T19:36:32+00:00"
-  },
-  {
-   "title": "Defending against ARTEX with Microsoft Perception",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
-   "source": "Microsoft Security Blog",
-   "date": "2026-11-29T18:15:41+00:00"
-  },
-  {
    "title": "CTO of \u2018RansomwareHelp\u2019 Indicted for Wire Fraud",
    "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
    "source": "Krebs on Security",
    "date": "2026-11-21T00:36:39+00:00"
-  },
-  {
-   "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
-   "link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
-   "source": "Krebs on Security",
-   "date": "2026-11-18T02:52:04+00:00"
   }
  ],
  "errors": {}
