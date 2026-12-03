@@ -1,38 +1,158 @@
 {
- "updated": "2026-12-02T17:30:52.103118+00:00",
+ "updated": "2026-12-03T19:35:47.584391+00:00",
  "m365": {
   "status": "Available",
-  "checked": "2026-12-02T17:30:52.168422+00:00",
+  "checked": "2026-12-03T19:35:47.770500+00:00",
   "link": "https://status.cloud.microsoft/"
  },
  "aws": {
   "status": "2 open events",
   "link": "https://health.aws.amazon.com/health/status",
-  "checked": "2026-12-02T17:30:52.103118+00:00"
+  "checked": "2026-12-03T19:35:47.584391+00:00"
  },
  "wasabi": {
   "status": "Service Under Maintenance",
   "link": "https://status.wasabi.com/",
-  "checked": "2026-12-02T17:30:52.103118+00:00"
+  "checked": "2026-12-03T19:35:47.584391+00:00"
  },
  "items": [
   {
-   "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
+   "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
    "source": "BleepingComputer",
-   "date": "2026-12-02T17:18:56+00:00"
+   "date": "2026-12-03T19:21:39+00:00"
   },
   {
-   "title": "pCloud confirms hackers accessed encrypted password vaults",
-   "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
-   "source": "BleepingComputer",
-   "date": "2026-12-02T16:06:23+00:00"
-  },
-  {
-   "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
-   "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+   "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+   "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
    "source": "The Hacker News",
-   "date": "2026-12-02T15:30:43+00:00"
+   "date": "2026-12-03T17:43:10+00:00"
+  },
+  {
+   "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+   "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+   "source": "The Hacker News",
+   "date": "2026-12-03T17:24:41+00:00"
+  },
+  {
+   "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+   "link": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+   "source": "The Hacker News",
+   "date": "2026-12-03T17:04:49+00:00"
+  },
+  {
+   "title": "What\u2019s new in Microsoft Security: December 2026",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
+   "source": "Microsoft Security Blog",
+   "date": "2026-12-03T17:00:00+00:00"
+  },
+  {
+   "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
+   "link": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
+   "source": "SecurityWeek",
+   "date": "2026-12-03T16:51:28+00:00"
+  },
+  {
+   "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
+   "link": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
+   "source": "SecurityWeek",
+   "date": "2026-12-03T16:04:12+00:00"
+  },
+  {
+   "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
+   "link": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+   "source": "BleepingComputer",
+   "date": "2026-12-03T15:01:11+00:00"
+  },
+  {
+   "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+   "link": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+   "source": "BleepingComputer",
+   "date": "2026-12-03T14:14:17+00:00"
+  },
+  {
+   "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+   "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+   "source": "The Hacker News",
+   "date": "2026-12-03T14:13:09+00:00"
+  },
+  {
+   "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
+   "link": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
+   "source": "SecurityWeek",
+   "date": "2026-12-03T13:51:00+00:00"
+  },
+  {
+   "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+   "link": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+   "source": "BleepingComputer",
+   "date": "2026-12-03T13:30:00+00:00"
+  },
+  {
+   "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+   "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+   "source": "The Hacker News",
+   "date": "2026-12-03T12:34:55+00:00"
+  },
+  {
+   "title": "CISO Conversations: Pascal Andrei \u2013 Why Airbus Has a CSO and Not a CISO",
+   "link": "https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/",
+   "source": "SecurityWeek",
+   "date": "2026-12-03T12:23:15+00:00"
+  },
+  {
+   "title": "Django Patches \u2018Django4Shell\u2019 Flaw Leading to RCE",
+   "link": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
+   "source": "SecurityWeek",
+   "date": "2026-12-03T12:13:50+00:00"
+  },
+  {
+   "title": "Patches Take Weeks, Here's What to Do Until Then",
+   "link": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+   "source": "The Hacker News",
+   "date": "2026-12-03T12:03:32+00:00"
+  },
+  {
+   "title": "Accenture Responds to INC Ransomware Group\u2019s Data Theft Claims",
+   "link": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
+   "source": "SecurityWeek",
+   "date": "2026-12-03T12:01:49+00:00"
+  },
+  {
+   "title": "UK announces ransomware payment ban for public sector orgs",
+   "link": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+   "source": "BleepingComputer",
+   "date": "2026-12-03T11:33:14+00:00"
+  },
+  {
+   "title": "Microsoft: November Windows updates break Autodesk cloud sync",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
+   "source": "BleepingComputer",
+   "date": "2026-12-03T10:20:08+00:00"
+  },
+  {
+   "title": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
+   "source": "Dark Reading",
+   "date": "2026-12-03T09:00:00+00:00"
+  },
+  {
+   "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "source": "Microsoft Security Blog",
+   "date": "2026-12-03T02:34:26+00:00"
+  },
+  {
+   "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
+   "link": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
+   "source": "Dark Reading",
+   "date": "2026-12-02T21:57:23+00:00"
+  },
+  {
+   "title": "Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
+   "source": "Dark Reading",
+   "date": "2026-12-02T20:53:15+00:00"
   },
   {
    "title": "Lawmakers Probe Data Security at ID Verification Firms",
@@ -41,58 +161,10 @@
    "date": "2026-12-02T15:17:48+00:00"
   },
   {
-   "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-   "link": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
-   "source": "The Hacker News",
-   "date": "2026-12-02T14:57:04+00:00"
-  },
-  {
-   "title": "Artex Flaw Turns Websites into Platforms for Attacker Commands",
+   "title": "Artex Flaw Turns Websites Into Platforms for Attacker Commands",
    "link": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
    "source": "Dark Reading",
    "date": "2026-12-02T14:46:10+00:00"
-  },
-  {
-   "title": "Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model",
-   "link": "https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/",
-   "source": "SecurityWeek",
-   "date": "2026-12-02T14:40:38+00:00"
-  },
-  {
-   "title": "Mint Security Emerges From Stealth With $35 Million in Funding",
-   "link": "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/",
-   "source": "SecurityWeek",
-   "date": "2026-12-02T14:24:38+00:00"
-  },
-  {
-   "title": "2026 CISO Salary Report: Company Size Matters More Than AI",
-   "link": "https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/",
-   "source": "SecurityWeek",
-   "date": "2026-12-02T14:00:00+00:00"
-  },
-  {
-   "title": "Chrome 158 Update Patches 229 Vulnerabilities",
-   "link": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/",
-   "source": "SecurityWeek",
-   "date": "2026-12-02T13:59:24+00:00"
-  },
-  {
-   "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-   "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
-   "source": "The Hacker News",
-   "date": "2026-12-02T13:30:23+00:00"
-  },
-  {
-   "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
-   "link": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
-   "source": "SecurityWeek",
-   "date": "2026-12-02T13:11:38+00:00"
-  },
-  {
-   "title": "WhatsApp blocks logins on iPhones running older iOS versions",
-   "link": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
-   "source": "BleepingComputer",
-   "date": "2026-12-02T13:05:42+00:00"
   },
   {
    "title": "Defense Critical Infrastructure Community Coordination Guide",
@@ -101,52 +173,10 @@
    "date": "2026-12-02T12:00:00+00:00"
   },
   {
-   "title": "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones",
-   "link": "https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/",
-   "source": "SecurityWeek",
-   "date": "2026-12-02T11:50:57+00:00"
-  },
-  {
-   "title": "HPE warns of hardcoded credentials in Networking COP platform",
-   "link": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
-   "source": "BleepingComputer",
-   "date": "2026-12-02T11:31:04+00:00"
-  },
-  {
-   "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
-   "link": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
-   "source": "The Hacker News",
-   "date": "2026-12-02T11:30:00+00:00"
-  },
-  {
-   "title": "FBI warns of scammers impersonating European venture capitalists",
-   "link": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
-   "source": "BleepingComputer",
-   "date": "2026-12-02T10:16:28+00:00"
-  },
-  {
-   "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
-   "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
-   "source": "The Hacker News",
-   "date": "2026-12-02T09:26:17+00:00"
-  },
-  {
-   "title": "Google upgrades Android security and scam protection features",
-   "link": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
-   "source": "BleepingComputer",
-   "date": "2026-12-02T08:54:02+00:00"
-  },
-  {
    "title": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
    "source": "Dark Reading",
    "date": "2026-12-02T07:00:00+00:00"
-  },
-  {
-   "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-   "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-   "source": "The Hacker News",
-   "date": "2026-12-02T06:22:12+00:00"
   },
   {
    "title": "Threat actors use AI-assisted framework to target Linux systems",
@@ -155,38 +185,8 @@
    "date": "2026-12-01T22:34:57+00:00"
   },
   {
-   "title": "Canada Spots AI Threats to Government Networks",
-   "link": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
-   "source": "Dark Reading",
-   "date": "2026-12-01T21:33:10+00:00"
-  },
-  {
-   "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
-   "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
-   "source": "Dark Reading",
-   "date": "2026-12-01T21:09:18+00:00"
-  },
-  {
-   "title": "Microsoft named a Leader in the first-ever Gartner\u00ae Magic Quadrant\u2122 for Integrated Security Operations Center Systems",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/",
-   "source": "Microsoft Security Blog",
-   "date": "2026-12-01T17:00:00+00:00"
-  },
-  {
-   "title": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems",
-   "link": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
-   "source": "Dark Reading",
-   "date": "2026-12-01T15:42:30+00:00"
-  },
-  {
    "title": "Nextgen Healthcare Mirth Connect",
    "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
-   "source": "CISA",
-   "date": "2026-12-01T12:00:00+00:00"
-  },
-  {
-   "title": "OFFIS DCMTK (DICOM Toolkit)",
-   "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
    "source": "CISA",
    "date": "2026-12-01T12:00:00+00:00"
   },
