@@ -1,44 +1,128 @@
 {
- "updated": "2026-12-03T19:35:47.584391+00:00",
+ "updated": "2026-12-04T10:17:44.327763+00:00",
  "m365": {
   "status": "Available",
-  "checked": "2026-12-03T19:35:47.770500+00:00",
+  "checked": "2026-12-04T10:17:44.353230+00:00",
   "link": "https://status.cloud.microsoft/"
  },
  "aws": {
   "status": "2 open events",
   "link": "https://health.aws.amazon.com/health/status",
-  "checked": "2026-12-03T19:35:47.584391+00:00"
+  "checked": "2026-12-04T10:17:44.327763+00:00"
  },
  "wasabi": {
-  "status": "Service Under Maintenance",
+  "status": "Available",
   "link": "https://status.wasabi.com/",
-  "checked": "2026-12-03T19:35:47.584391+00:00"
+  "checked": "2026-12-04T10:17:44.327763+00:00"
  },
  "items": [
   {
-   "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+   "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+   "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
    "source": "BleepingComputer",
-   "date": "2026-12-03T19:21:39+00:00"
+   "date": "2026-12-04T09:44:22+00:00"
+  },
+  {
+   "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
+   "link": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
+   "source": "SecurityWeek",
+   "date": "2026-12-04T08:54:17+00:00"
+  },
+  {
+   "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+   "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+   "source": "BleepingComputer",
+   "date": "2026-12-04T08:38:40+00:00"
+  },
+  {
+   "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+   "link": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+   "source": "SecurityWeek",
+   "date": "2026-12-04T08:02:45+00:00"
+  },
+  {
+   "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+   "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-04T07:37:14+00:00"
+  },
+  {
+   "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+   "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+   "source": "The Hacker News",
+   "date": "2026-12-04T07:26:58+00:00"
+  },
+  {
+   "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+   "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+   "source": "The Hacker News",
+   "date": "2026-12-04T07:08:57+00:00"
+  },
+  {
+   "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+   "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+   "source": "The Hacker News",
+   "date": "2026-12-04T04:19:14+00:00"
+  },
+  {
+   "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+   "source": "BleepingComputer",
+   "date": "2026-12-04T01:08:48+00:00"
+  },
+  {
+   "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
+   "link": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
+   "source": "Dark Reading",
+   "date": "2026-12-03T22:51:31+00:00"
+  },
+  {
+   "title": "Game Consoles, Smartwatches Lurk on Critical Networks",
+   "link": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
+   "source": "Dark Reading",
+   "date": "2026-12-03T22:27:31+00:00"
+  },
+  {
+   "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+   "source": "BleepingComputer",
+   "date": "2026-12-03T22:14:03+00:00"
+  },
+  {
+   "title": "American Bar Association battles AI-powered cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+   "source": "BleepingComputer",
+   "date": "2026-12-03T21:39:06+00:00"
+  },
+  {
+   "title": "UK to Ban Ransom Payments & Mandate Incident Reporting",
+   "link": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
+   "source": "Dark Reading",
+   "date": "2026-12-03T21:23:04+00:00"
+  },
+  {
+   "title": "What We Missed: 1Password Breached Via GitHub Account",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
+   "source": "Dark Reading",
+   "date": "2026-12-03T20:50:06+00:00"
+  },
+  {
+   "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+   "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+   "source": "The Hacker News",
+   "date": "2026-12-03T18:23:43+00:00"
+  },
+  {
+   "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+   "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+   "source": "The Hacker News",
+   "date": "2026-12-03T17:45:35+00:00"
   },
   {
    "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
    "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
    "source": "The Hacker News",
    "date": "2026-12-03T17:43:10+00:00"
-  },
-  {
-   "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-   "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
-   "source": "The Hacker News",
-   "date": "2026-12-03T17:24:41+00:00"
-  },
-  {
-   "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-   "link": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-   "source": "The Hacker News",
-   "date": "2026-12-03T17:04:49+00:00"
   },
   {
    "title": "What\u2019s new in Microsoft Security: December 2026",
@@ -59,40 +143,10 @@
    "date": "2026-12-03T16:04:12+00:00"
   },
   {
-   "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
-   "link": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
-   "source": "BleepingComputer",
-   "date": "2026-12-03T15:01:11+00:00"
-  },
-  {
-   "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-   "link": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-   "source": "BleepingComputer",
-   "date": "2026-12-03T14:14:17+00:00"
-  },
-  {
-   "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
-   "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-   "source": "The Hacker News",
-   "date": "2026-12-03T14:13:09+00:00"
-  },
-  {
    "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
    "link": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
    "source": "SecurityWeek",
    "date": "2026-12-03T13:51:00+00:00"
-  },
-  {
-   "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
-   "link": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
-   "source": "BleepingComputer",
-   "date": "2026-12-03T13:30:00+00:00"
-  },
-  {
-   "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
-   "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
-   "source": "The Hacker News",
-   "date": "2026-12-03T12:34:55+00:00"
   },
   {
    "title": "CISO Conversations: Pascal Andrei \u2013 Why Airbus Has a CSO and Not a CISO",
@@ -101,34 +155,10 @@
    "date": "2026-12-03T12:23:15+00:00"
   },
   {
-   "title": "Django Patches \u2018Django4Shell\u2019 Flaw Leading to RCE",
-   "link": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
-   "source": "SecurityWeek",
-   "date": "2026-12-03T12:13:50+00:00"
-  },
-  {
-   "title": "Patches Take Weeks, Here's What to Do Until Then",
-   "link": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
-   "source": "The Hacker News",
-   "date": "2026-12-03T12:03:32+00:00"
-  },
-  {
-   "title": "Accenture Responds to INC Ransomware Group\u2019s Data Theft Claims",
-   "link": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
-   "source": "SecurityWeek",
-   "date": "2026-12-03T12:01:49+00:00"
-  },
-  {
-   "title": "UK announces ransomware payment ban for public sector orgs",
-   "link": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
-   "source": "BleepingComputer",
-   "date": "2026-12-03T11:33:14+00:00"
-  },
-  {
-   "title": "Microsoft: November Windows updates break Autodesk cloud sync",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
-   "source": "BleepingComputer",
-   "date": "2026-12-03T10:20:08+00:00"
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "source": "CISA",
+   "date": "2026-12-03T12:00:00+00:00"
   },
   {
    "title": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
@@ -149,46 +179,16 @@
    "date": "2026-12-02T21:57:23+00:00"
   },
   {
-   "title": "Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
-   "source": "Dark Reading",
-   "date": "2026-12-02T20:53:15+00:00"
-  },
-  {
    "title": "Lawmakers Probe Data Security at ID Verification Firms",
    "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
    "source": "Krebs on Security",
    "date": "2026-12-02T15:17:48+00:00"
   },
   {
-   "title": "Artex Flaw Turns Websites Into Platforms for Attacker Commands",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
-   "source": "Dark Reading",
-   "date": "2026-12-02T14:46:10+00:00"
-  },
-  {
    "title": "Defense Critical Infrastructure Community Coordination Guide",
    "link": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
    "source": "CISA",
    "date": "2026-12-02T12:00:00+00:00"
-  },
-  {
-   "title": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
-   "source": "Dark Reading",
-   "date": "2026-12-02T07:00:00+00:00"
-  },
-  {
-   "title": "Threat actors use AI-assisted framework to target Linux systems",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
-   "source": "Microsoft Security Blog",
-   "date": "2026-12-01T22:34:57+00:00"
-  },
-  {
-   "title": "Nextgen Healthcare Mirth Connect",
-   "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
-   "source": "CISA",
-   "date": "2026-12-01T12:00:00+00:00"
   },
   {
    "title": "CTO of \u2018RansomwareHelp\u2019 Indicted for Wire Fraud",
