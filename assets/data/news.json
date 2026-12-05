@@ -1,21 +1,63 @@
 {
- "updated": "2026-12-05T12:08:10.989659+00:00",
+ "updated": "2026-12-05T20:37:54.902959+00:00",
  "m365": {
   "status": "Available",
-  "checked": "2026-12-05T12:08:11.179039+00:00",
+  "checked": "2026-12-05T20:37:54.923498+00:00",
   "link": "https://status.cloud.microsoft/"
  },
  "aws": {
   "status": "2 open events",
   "link": "https://health.aws.amazon.com/health/status",
-  "checked": "2026-12-05T12:08:10.989659+00:00"
+  "checked": "2026-12-05T20:37:54.902959+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
-  "checked": "2026-12-05T12:08:10.989659+00:00"
+  "checked": "2026-12-05T20:37:54.902959+00:00"
  },
  "items": [
+  {
+   "title": "Mixpanel discloses new security breach impacting customers",
+   "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+   "source": "BleepingComputer",
+   "date": "2026-12-05T20:33:30+00:00"
+  },
+  {
+   "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+   "source": "BleepingComputer",
+   "date": "2026-12-05T19:29:11+00:00"
+  },
+  {
+   "title": "British Spy Chief Warns of AI\u2019s \u2018Catastrophic Risks\u2019 and Cyber Disruption Ahead",
+   "link": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+   "source": "SecurityWeek",
+   "date": "2026-12-05T18:48:22+00:00"
+  },
+  {
+   "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+   "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+   "source": "The Hacker News",
+   "date": "2026-12-05T18:12:30+00:00"
+  },
+  {
+   "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+   "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+   "source": "The Hacker News",
+   "date": "2026-12-05T17:28:53+00:00"
+  },
+  {
+   "title": "GL.iNet admits using reverse shells on routers during breach response",
+   "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+   "source": "BleepingComputer",
+   "date": "2026-12-05T15:05:15+00:00"
+  },
+  {
+   "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+   "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+   "source": "BleepingComputer",
+   "date": "2026-12-05T14:10:19+00:00"
+  },
   {
    "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
    "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
@@ -41,12 +83,6 @@
    "date": "2026-12-05T05:55:22+00:00"
   },
   {
-   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-   "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-   "source": "The Hacker News",
-   "date": "2026-12-05T05:51:09+00:00"
-  },
-  {
    "title": "G.SKILL website hacked to distribute malware in software downloads",
    "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
    "source": "BleepingComputer",
@@ -65,10 +101,16 @@
    "date": "2026-12-04T19:18:19+00:00"
   },
   {
-   "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-   "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-   "source": "BleepingComputer",
-   "date": "2026-12-04T18:09:49+00:00"
+   "title": "How Frontier Models Change Everything & Nothing About Cybersecurity",
+   "link": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
+   "source": "Dark Reading",
+   "date": "2026-12-04T18:59:17+00:00"
+  },
+  {
+   "title": "A Security Skeptic's Guide to Frontier Model Speculation",
+   "link": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
+   "source": "Dark Reading",
+   "date": "2026-12-04T18:15:04+00:00"
   },
   {
    "title": "November's Outages Are a Resilience Wake-up Call",
@@ -77,34 +119,16 @@
    "date": "2026-12-04T16:25:19+00:00"
   },
   {
-   "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-   "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-   "source": "The Hacker News",
-   "date": "2026-12-04T16:16:11+00:00"
-  },
-  {
    "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
    "link": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
    "source": "SecurityWeek",
    "date": "2026-12-04T15:13:53+00:00"
   },
   {
-   "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-   "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-   "source": "BleepingComputer",
-   "date": "2026-12-04T15:00:10+00:00"
-  },
-  {
    "title": "Who's Responsible for the AI Agents Running in Your Network?",
    "link": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
    "source": "Dark Reading",
    "date": "2026-12-04T15:00:00+00:00"
-  },
-  {
-   "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-   "source": "BleepingComputer",
-   "date": "2026-12-04T14:15:23+00:00"
   },
   {
    "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
@@ -117,12 +141,6 @@
    "link": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
    "source": "SecurityWeek",
    "date": "2026-12-04T13:18:36+00:00"
-  },
-  {
-   "title": "OpenEMR healthcare software bugs exploited for credential theft",
-   "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-   "source": "BleepingComputer",
-   "date": "2026-12-04T13:05:24+00:00"
   },
   {
    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
@@ -147,24 +165,6 @@
    "link": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
    "source": "SecurityWeek",
    "date": "2026-12-04T10:51:24+00:00"
-  },
-  {
-   "title": "UK Advances Targeted Ransomware Payment Ban",
-   "link": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
-   "source": "SecurityWeek",
-   "date": "2026-12-04T10:42:06+00:00"
-  },
-  {
-   "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
-   "link": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
-   "source": "Dark Reading",
-   "date": "2026-12-03T22:51:31+00:00"
-  },
-  {
-   "title": "Game Consoles, Smartwatches Lurk on Critical Networks",
-   "link": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
-   "source": "Dark Reading",
-   "date": "2026-12-03T22:27:31+00:00"
   },
   {
    "title": "What\u2019s new in Microsoft Security: December 2026",
