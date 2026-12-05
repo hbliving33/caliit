@@ -1,21 +1,51 @@
 {
- "updated": "2026-12-05T02:29:31.939897+00:00",
+ "updated": "2026-12-05T12:08:10.989659+00:00",
  "m365": {
   "status": "Available",
-  "checked": "2026-12-05T02:29:31.974942+00:00",
+  "checked": "2026-12-05T12:08:11.179039+00:00",
   "link": "https://status.cloud.microsoft/"
  },
  "aws": {
   "status": "2 open events",
   "link": "https://health.aws.amazon.com/health/status",
-  "checked": "2026-12-05T02:29:31.939897+00:00"
+  "checked": "2026-12-05T12:08:10.989659+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
-  "checked": "2026-12-05T02:29:31.939897+00:00"
+  "checked": "2026-12-05T12:08:10.989659+00:00"
  },
  "items": [
+  {
+   "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+   "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+   "source": "The Hacker News",
+   "date": "2026-12-05T11:17:01+00:00"
+  },
+  {
+   "title": "The State of Cybersecurity in the Age of AI",
+   "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+   "source": "The Hacker News",
+   "date": "2026-12-05T11:16:48+00:00"
+  },
+  {
+   "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+   "source": "The Hacker News",
+   "date": "2026-12-05T11:04:59+00:00"
+  },
+  {
+   "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+   "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+   "source": "The Hacker News",
+   "date": "2026-12-05T05:55:22+00:00"
+  },
+  {
+   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+   "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+   "source": "The Hacker News",
+   "date": "2026-12-05T05:51:09+00:00"
+  },
   {
    "title": "G.SKILL website hacked to distribute malware in software downloads",
    "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
@@ -95,12 +125,6 @@
    "date": "2026-12-04T13:05:24+00:00"
   },
   {
-   "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-   "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-   "source": "The Hacker News",
-   "date": "2026-12-04T12:02:04+00:00"
-  },
-  {
    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
    "link": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
    "source": "CISA",
@@ -113,22 +137,10 @@
    "date": "2026-12-04T11:50:11+00:00"
   },
   {
-   "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-   "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-   "source": "The Hacker News",
-   "date": "2026-12-04T11:36:14+00:00"
-  },
-  {
    "title": "Acquia Data Breach Puts Customer Credentials at Risk",
    "link": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
    "source": "SecurityWeek",
    "date": "2026-12-04T11:34:01+00:00"
-  },
-  {
-   "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-   "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-   "source": "The Hacker News",
-   "date": "2026-12-04T11:01:47+00:00"
   },
   {
    "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
@@ -141,18 +153,6 @@
    "link": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
    "source": "SecurityWeek",
    "date": "2026-12-04T10:42:06+00:00"
-  },
-  {
-   "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-   "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-   "source": "The Hacker News",
-   "date": "2026-12-04T09:56:39+00:00"
-  },
-  {
-   "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-   "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-   "source": "The Hacker News",
-   "date": "2026-12-04T07:26:58+00:00"
   },
   {
    "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
