@@ -1,26 +1,116 @@
 {
- "updated": "2026-12-07T13:41:50.705420+00:00",
+ "updated": "2026-12-08T03:35:23.461388+00:00",
  "m365": {
   "status": "Available",
-  "checked": "2026-12-07T13:41:50.915531+00:00",
+  "checked": "2026-12-08T03:35:23.572176+00:00",
   "link": "https://status.cloud.microsoft/"
  },
  "aws": {
   "status": "2 open events",
   "link": "https://health.aws.amazon.com/health/status",
-  "checked": "2026-12-07T13:41:50.705420+00:00"
+  "checked": "2026-12-08T03:35:23.461388+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
-  "checked": "2026-12-07T13:41:50.705420+00:00"
+  "checked": "2026-12-08T03:35:23.461388+00:00"
  },
  "items": [
+  {
+   "title": "AARP takes systems offline over AI-related security concerns",
+   "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+   "source": "BleepingComputer",
+   "date": "2026-12-08T01:25:53+00:00"
+  },
+  {
+   "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
+   "source": "Dark Reading",
+   "date": "2026-12-07T22:53:21+00:00"
+  },
+  {
+   "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-07T22:32:02+00:00"
+  },
+  {
+   "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+   "source": "BleepingComputer",
+   "date": "2026-12-07T22:15:18+00:00"
+  },
+  {
+   "title": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
+   "link": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
+   "source": "Dark Reading",
+   "date": "2026-12-07T21:35:47+00:00"
+  },
+  {
+   "title": "LG Energy Solution cyberattack disrupts global production",
+   "link": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+   "source": "BleepingComputer",
+   "date": "2026-12-07T20:30:40+00:00"
+  },
+  {
+   "title": "HashiCorp GitHub breach exposes keys used to publish software",
+   "link": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+   "source": "BleepingComputer",
+   "date": "2026-12-07T18:25:28+00:00"
+  },
+  {
+   "title": "Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk",
+   "link": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
+   "source": "Dark Reading",
+   "date": "2026-12-07T18:20:28+00:00"
+  },
+  {
+   "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+   "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+   "source": "The Hacker News",
+   "date": "2026-12-07T17:50:04+00:00"
+  },
+  {
+   "title": "\u26a1 Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+   "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+   "source": "The Hacker News",
+   "date": "2026-12-07T16:12:42+00:00"
+  },
+  {
+   "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
+   "source": "Dark Reading",
+   "date": "2026-12-07T15:55:18+00:00"
+  },
+  {
+   "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+   "link": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+   "source": "BleepingComputer",
+   "date": "2026-12-07T15:00:10+00:00"
+  },
+  {
+   "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
+   "link": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
+   "source": "SecurityWeek",
+   "date": "2026-12-07T14:26:42+00:00"
+  },
+  {
+   "title": "The Detection Gap AI-driven Attackers Are Exploiting\u2014And How to Close It",
+   "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+   "source": "The Hacker News",
+   "date": "2026-12-07T13:44:30+00:00"
+  },
   {
    "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
    "link": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
    "source": "SecurityWeek",
    "date": "2026-12-07T13:25:47+00:00"
+  },
+  {
+   "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+   "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+   "source": "The Hacker News",
+   "date": "2026-12-07T12:56:26+00:00"
   },
   {
    "title": "US Power Giant NRG Reveals Customer Data Theft",
@@ -29,28 +119,22 @@
    "date": "2026-12-07T12:49:10+00:00"
   },
   {
-   "title": "TeamViewer urges customers to patch max severity RCE chain",
-   "link": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
-   "source": "BleepingComputer",
-   "date": "2026-12-07T12:21:42+00:00"
-  },
-  {
    "title": "Mixpanel Resets Credentials in Response to Cyberattack",
    "link": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
    "source": "SecurityWeek",
    "date": "2026-12-07T12:00:38+00:00"
   },
   {
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "source": "CISA",
+   "date": "2026-12-07T12:00:00+00:00"
+  },
+  {
    "title": "Poland\u2019s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
    "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
    "source": "The Hacker News",
    "date": "2026-12-07T11:39:40+00:00"
-  },
-  {
-   "title": "NRG Energy discloses data breach exposing customer information",
-   "link": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
-   "source": "BleepingComputer",
-   "date": "2026-12-07T11:18:27+00:00"
   },
   {
    "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
@@ -65,67 +149,13 @@
    "date": "2026-12-07T10:49:47+00:00"
   },
   {
-   "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
-   "link": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
-   "source": "SecurityWeek",
-   "date": "2026-12-07T09:35:00+00:00"
-  },
-  {
-   "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
-   "source": "BleepingComputer",
-   "date": "2026-12-07T09:34:17+00:00"
-  },
-  {
-   "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-07T08:30:41+00:00"
-  },
-  {
    "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
    "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
    "source": "The Hacker News",
    "date": "2026-12-07T08:28:10+00:00"
   },
   {
-   "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-   "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-   "source": "The Hacker News",
-   "date": "2026-12-07T06:16:21+00:00"
-  },
-  {
-   "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-   "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-   "source": "The Hacker News",
-   "date": "2026-12-07T05:42:14+00:00"
-  },
-  {
-   "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-   "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-   "source": "BleepingComputer",
-   "date": "2026-12-06T21:27:55+00:00"
-  },
-  {
-   "title": "Liberty Mutual investigates data breach after hackers email customers",
-   "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-   "source": "BleepingComputer",
-   "date": "2026-12-06T21:01:30+00:00"
-  },
-  {
-   "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-   "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-   "source": "The Hacker News",
-   "date": "2026-12-05T18:12:30+00:00"
-  },
-  {
-   "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-   "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-   "source": "The Hacker News",
-   "date": "2026-12-05T17:28:53+00:00"
-  },
-  {
-   "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+   "title": "Millions of PLCs at Risk From 40 New CODESYS Bugs",
    "link": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
    "source": "Dark Reading",
    "date": "2026-12-04T20:39:25+00:00"
@@ -135,30 +165,6 @@
    "link": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
    "source": "Dark Reading",
    "date": "2026-12-04T18:59:17+00:00"
-  },
-  {
-   "title": "A Security Skeptic's Guide to Frontier Model Speculation",
-   "link": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
-   "source": "Dark Reading",
-   "date": "2026-12-04T18:15:04+00:00"
-  },
-  {
-   "title": "November's Outages Are a Resilience Wake-up Call",
-   "link": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
-   "source": "Dark Reading",
-   "date": "2026-12-04T16:25:19+00:00"
-  },
-  {
-   "title": "Who's Responsible for the AI Agents Running in Your Network?",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
-   "source": "Dark Reading",
-   "date": "2026-12-04T15:00:00+00:00"
-  },
-  {
-   "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
-   "link": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
-   "source": "Dark Reading",
-   "date": "2026-12-04T14:14:58+00:00"
   },
   {
    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
@@ -171,12 +177,6 @@
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
    "source": "Microsoft Security Blog",
    "date": "2026-12-03T17:00:00+00:00"
-  },
-  {
-   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
-   "source": "CISA",
-   "date": "2026-12-03T12:00:00+00:00"
   },
   {
    "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
