@@ -1,21 +1,69 @@
 {
- "updated": "2026-12-12T05:55:49.037680+00:00",
+ "updated": "2026-12-12T22:22:09.530200+00:00",
  "m365": {
   "status": "Available",
-  "checked": "2026-12-12T05:55:49.230451+00:00",
+  "checked": "2026-12-12T22:22:09.677940+00:00",
   "link": "https://status.cloud.microsoft/"
  },
  "aws": {
   "status": "2 open events",
   "link": "https://health.aws.amazon.com/health/status",
-  "checked": "2026-12-12T05:55:49.037680+00:00"
+  "checked": "2026-12-12T22:22:09.530200+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
-  "checked": "2026-12-12T05:55:49.037680+00:00"
+  "checked": "2026-12-12T22:22:09.530200+00:00"
  },
  "items": [
+  {
+   "title": "EVE Online data breach exposes players' real-world identities",
+   "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+   "source": "BleepingComputer",
+   "date": "2026-12-12T17:50:56+00:00"
+  },
+  {
+   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+   "source": "BleepingComputer",
+   "date": "2026-12-12T15:16:54+00:00"
+  },
+  {
+   "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+   "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+   "source": "BleepingComputer",
+   "date": "2026-12-12T14:10:19+00:00"
+  },
+  {
+   "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+   "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+   "source": "The Hacker News",
+   "date": "2026-12-12T11:48:35+00:00"
+  },
+  {
+   "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+   "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+   "source": "The Hacker News",
+   "date": "2026-12-12T10:53:27+00:00"
+  },
+  {
+   "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+   "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+   "source": "The Hacker News",
+   "date": "2026-12-12T10:10:06+00:00"
+  },
+  {
+   "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+   "link": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+   "source": "SecurityWeek",
+   "date": "2026-12-12T10:06:50+00:00"
+  },
+  {
+   "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+   "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+   "source": "The Hacker News",
+   "date": "2026-12-12T09:44:28+00:00"
+  },
   {
    "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
@@ -63,24 +111,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
    "source": "BleepingComputer",
    "date": "2026-12-11T18:20:25+00:00"
-  },
-  {
-   "title": "Unpatched critical orjson Python library flaws allow code execution",
-   "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-   "source": "BleepingComputer",
-   "date": "2026-12-11T17:48:35+00:00"
-  },
-  {
-   "title": "FL Studio tells users 'please update' to fix code execution flaw",
-   "link": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-   "source": "BleepingComputer",
-   "date": "2026-12-11T17:30:58+00:00"
-  },
-  {
-   "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-   "link": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-   "source": "BleepingComputer",
-   "date": "2026-12-11T17:09:20+00:00"
   },
   {
    "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard\u2019s .NET arsenal",
@@ -131,46 +161,16 @@
    "date": "2026-12-11T13:07:34+00:00"
   },
   {
-   "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-   "link": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
-   "source": "The Hacker News",
-   "date": "2026-12-11T12:40:00+00:00"
-  },
-  {
    "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
    "link": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
    "source": "SecurityWeek",
    "date": "2026-12-11T12:15:28+00:00"
   },
   {
-   "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-   "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-   "source": "The Hacker News",
-   "date": "2026-12-11T12:00:03+00:00"
-  },
-  {
    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
    "link": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
    "source": "CISA",
    "date": "2026-12-11T12:00:00+00:00"
-  },
-  {
-   "title": "Avant Data Breach Impacts Close to 11 Million People",
-   "link": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
-   "source": "SecurityWeek",
-   "date": "2026-12-11T11:54:55+00:00"
-  },
-  {
-   "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-   "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-   "source": "The Hacker News",
-   "date": "2026-12-11T09:19:37+00:00"
-  },
-  {
-   "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-   "link": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-   "source": "The Hacker News",
-   "date": "2026-12-11T08:13:21+00:00"
   },
   {
    "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
