@@ -1,21 +1,93 @@
 {
- "updated": "2026-12-17T06:08:27.742301+00:00",
+ "updated": "2026-12-17T13:19:35.378320+00:00",
  "m365": {
   "status": "Available",
-  "checked": "2026-12-17T06:08:28.144911+00:00",
+  "checked": "2026-12-17T13:19:35.402106+00:00",
   "link": "https://status.cloud.microsoft/"
  },
  "aws": {
   "status": "2 open events",
   "link": "https://health.aws.amazon.com/health/status",
-  "checked": "2026-12-17T06:08:27.742301+00:00"
+  "checked": "2026-12-17T13:19:35.378320+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
-  "checked": "2026-12-17T06:08:27.742301+00:00"
+  "checked": "2026-12-17T13:19:35.378320+00:00"
  },
  "items": [
+  {
+   "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+   "link": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
+   "source": "SecurityWeek",
+   "date": "2026-12-17T12:34:51+00:00"
+  },
+  {
+   "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+   "source": "BleepingComputer",
+   "date": "2026-12-17T12:21:42+00:00"
+  },
+  {
+   "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+   "link": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+   "source": "SecurityWeek",
+   "date": "2026-12-17T11:53:15+00:00"
+  },
+  {
+   "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+   "source": "BleepingComputer",
+   "date": "2026-12-17T11:19:46+00:00"
+  },
+  {
+   "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+   "link": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+   "source": "SecurityWeek",
+   "date": "2026-12-17T10:54:33+00:00"
+  },
+  {
+   "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
+   "link": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+   "source": "SecurityWeek",
+   "date": "2026-12-17T10:37:49+00:00"
+  },
+  {
+   "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+   "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+   "source": "BleepingComputer",
+   "date": "2026-12-17T10:00:00+00:00"
+  },
+  {
+   "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+   "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+   "source": "The Hacker News",
+   "date": "2026-12-17T08:47:35+00:00"
+  },
+  {
+   "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+   "source": "The Hacker News",
+   "date": "2026-12-17T08:36:28+00:00"
+  },
+  {
+   "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+   "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+   "source": "The Hacker News",
+   "date": "2026-12-17T08:30:11+00:00"
+  },
+  {
+   "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+   "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+   "source": "The Hacker News",
+   "date": "2026-12-17T08:01:26+00:00"
+  },
+  {
+   "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+   "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+   "source": "The Hacker News",
+   "date": "2026-12-17T07:14:15+00:00"
+  },
   {
    "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
@@ -59,64 +131,16 @@
    "date": "2026-12-16T21:37:40+00:00"
   },
   {
-   "title": "Resy dining reservation service taken offline after security incident",
-   "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-   "source": "BleepingComputer",
-   "date": "2026-12-16T20:46:03+00:00"
-  },
-  {
-   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-   "source": "BleepingComputer",
-   "date": "2026-12-16T20:42:34+00:00"
-  },
-  {
    "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
    "source": "Dark Reading",
    "date": "2026-12-16T20:38:20+00:00"
   },
   {
-   "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-   "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-   "source": "The Hacker News",
-   "date": "2026-12-16T19:26:51+00:00"
-  },
-  {
-   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-16T19:04:36+00:00"
-  },
-  {
-   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-   "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-   "source": "The Hacker News",
-   "date": "2026-12-16T18:49:03+00:00"
-  },
-  {
-   "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-   "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-   "source": "The Hacker News",
-   "date": "2026-12-16T17:00:55+00:00"
-  },
-  {
-   "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-   "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-   "source": "The Hacker News",
-   "date": "2026-12-16T16:56:17+00:00"
-  },
-  {
    "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
    "source": "Dark Reading",
    "date": "2026-12-16T15:48:55+00:00"
-  },
-  {
-   "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-   "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-   "source": "The Hacker News",
-   "date": "2026-12-16T15:16:11+00:00"
   },
   {
    "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
@@ -131,34 +155,10 @@
    "date": "2026-12-16T14:22:28+00:00"
   },
   {
-   "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
-   "link": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
-   "source": "SecurityWeek",
-   "date": "2026-12-16T13:05:45+00:00"
-  },
-  {
-   "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
-   "link": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
-   "source": "SecurityWeek",
-   "date": "2026-12-16T13:00:23+00:00"
-  },
-  {
-   "title": "Trend Micro Hacked via NemesIIS Vulnerability",
-   "link": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
-   "source": "SecurityWeek",
-   "date": "2026-12-16T12:30:20+00:00"
-  },
-  {
    "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
    "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
    "source": "CISA",
    "date": "2026-12-16T12:00:00+00:00"
-  },
-  {
-   "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
-   "link": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
-   "source": "SecurityWeek",
-   "date": "2026-12-16T11:31:30+00:00"
   },
   {
    "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
