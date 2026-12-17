@@ -1,21 +1,57 @@
 {
- "updated": "2026-12-17T19:05:16.208266+00:00",
+ "updated": "2026-12-17T22:51:29.425676+00:00",
  "m365": {
   "status": "Available",
-  "checked": "2026-12-17T19:05:16.532423+00:00",
+  "checked": "2026-12-17T22:51:29.464592+00:00",
   "link": "https://status.cloud.microsoft/"
  },
  "aws": {
   "status": "2 open events",
   "link": "https://health.aws.amazon.com/health/status",
-  "checked": "2026-12-17T19:05:16.208266+00:00"
+  "checked": "2026-12-17T22:51:29.425676+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
-  "checked": "2026-12-17T19:05:16.208266+00:00"
+  "checked": "2026-12-17T22:51:29.425676+00:00"
  },
  "items": [
+  {
+   "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+   "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+   "source": "Dark Reading",
+   "date": "2026-12-17T21:30:07+00:00"
+  },
+  {
+   "title": "How Project Hyenas found a missing reference in ksmbd",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+   "source": "Microsoft Security Blog",
+   "date": "2026-12-17T21:07:16+00:00"
+  },
+  {
+   "title": "Booking.com warns of third-party breach exposing ID verification data",
+   "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+   "source": "BleepingComputer",
+   "date": "2026-12-17T20:19:23+00:00"
+  },
+  {
+   "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+   "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+   "source": "The Hacker News",
+   "date": "2026-12-17T19:48:21+00:00"
+  },
+  {
+   "title": "Redis suffers security breach exposing customer database backups",
+   "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+   "source": "BleepingComputer",
+   "date": "2026-12-17T19:24:00+00:00"
+  },
+  {
+   "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+   "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+   "source": "The Hacker News",
+   "date": "2026-12-17T18:55:47+00:00"
+  },
   {
    "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
    "link": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
@@ -65,12 +101,6 @@
    "date": "2026-12-17T14:41:17+00:00"
   },
   {
-   "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-17T14:27:54+00:00"
-  },
-  {
    "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
    "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
    "source": "The Hacker News",
@@ -81,24 +111,6 @@
    "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
    "source": "The Hacker News",
    "date": "2026-12-17T13:51:19+00:00"
-  },
-  {
-   "title": "TikTok fined $2 bilion in Europe over addictive design",
-   "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
-   "source": "BleepingComputer",
-   "date": "2026-12-17T13:24:48+00:00"
-  },
-  {
-   "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-   "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-   "source": "The Hacker News",
-   "date": "2026-12-17T12:57:41+00:00"
-  },
-  {
-   "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-   "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
-   "source": "The Hacker News",
-   "date": "2026-12-17T12:40:00+00:00"
   },
   {
    "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
@@ -137,8 +149,8 @@
    "date": "2026-12-17T12:00:00+00:00"
   },
   {
-   "title": "Tozed Kangwei ZLT X300 5G CPE Router",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
    "source": "CISA",
    "date": "2026-12-17T12:00:00+00:00"
   },
@@ -167,12 +179,6 @@
    "date": "2026-12-17T06:00:00+00:00"
   },
   {
-   "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
-   "link": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
-   "source": "Dark Reading",
-   "date": "2026-12-16T22:23:17+00:00"
-  },
-  {
    "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
    "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
    "source": "Krebs on Security",
@@ -183,12 +189,6 @@
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
    "source": "Microsoft Security Blog",
    "date": "2026-12-15T19:15:00+00:00"
-  },
-  {
-   "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
-   "source": "Microsoft Security Blog",
-   "date": "2026-12-14T18:45:07+00:00"
   },
   {
    "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
