@@ -1,21 +1,33 @@
 {
- "updated": "2026-12-18T21:12:41.425932+00:00",
+ "updated": "2026-12-19T00:38:14.966222+00:00",
  "m365": {
   "status": "Available",
-  "checked": "2026-12-18T21:12:41.571544+00:00",
+  "checked": "2026-12-19T00:38:15.071760+00:00",
   "link": "https://status.cloud.microsoft/"
  },
  "aws": {
   "status": "2 open events",
   "link": "https://health.aws.amazon.com/health/status",
-  "checked": "2026-12-18T21:12:41.425932+00:00"
+  "checked": "2026-12-19T00:38:14.966222+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
-  "checked": "2026-12-18T21:12:41.425932+00:00"
+  "checked": "2026-12-19T00:38:14.966222+00:00"
  },
  "items": [
+  {
+   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+   "source": "BleepingComputer",
+   "date": "2026-12-18T22:41:27+00:00"
+  },
+  {
+   "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+   "source": "Dark Reading",
+   "date": "2026-12-18T21:36:22+00:00"
+  },
   {
    "title": "FreshBooks takes accounting platform offline after security threat",
    "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
@@ -155,12 +167,6 @@
    "date": "2026-12-18T11:04:15+00:00"
   },
   {
-   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-   "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-   "source": "BleepingComputer",
-   "date": "2026-12-18T10:20:40+00:00"
-  },
-  {
    "title": "LG \uc870\uc0ac\ub85c \uc778\ud574 \ud55c\uad6d\uc758 \uc0b0\uc5c5 \uc0ac\uc774\ubc84 \ubc29\uc5b4 \uccb4\uacc4\uac00 \uba74\ubc00\ud788 \uac80\ud1a0\ub418\uace0 \uc788\ub2e4",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
    "source": "Dark Reading",
@@ -171,12 +177,6 @@
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
    "source": "Dark Reading",
    "date": "2026-12-17T22:35:32+00:00"
-  },
-  {
-   "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
-   "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
-   "source": "Dark Reading",
-   "date": "2026-12-17T21:30:07+00:00"
   },
   {
    "title": "Inductive Automation Ignition",
