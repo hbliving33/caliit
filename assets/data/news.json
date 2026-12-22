@@ -1,23 +1,53 @@
 {
- "updated": "2026-12-21T19:08:05.209523+00:00",
+ "updated": "2026-12-22T01:33:06.693613+00:00",
  "m365": {
   "status": "Available",
-  "checked": "2026-12-21T19:08:05.378422+00:00",
+  "checked": "2026-12-22T01:33:06.717936+00:00",
   "link": "https://status.cloud.microsoft/"
  },
  "aws": {
   "status": "2 open events",
   "link": "https://health.aws.amazon.com/health/status",
-  "checked": "2026-12-21T19:08:05.209523+00:00"
+  "checked": "2026-12-22T01:33:06.693613+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
-  "checked": "2026-12-21T19:08:05.209523+00:00"
+  "checked": "2026-12-22T01:33:06.693613+00:00"
  },
  "items": [
   {
-   "title": "AI-Powered ARTEX attacks target US chipmakers, federal agencies",
+   "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+   "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+   "source": "Krebs on Security",
+   "date": "2026-12-21T23:05:56+00:00"
+  },
+  {
+   "title": "Yazio data breach exposes personal data of 26.5 million users",
+   "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+   "source": "BleepingComputer",
+   "date": "2026-12-21T23:00:16+00:00"
+  },
+  {
+   "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+   "source": "Dark Reading",
+   "date": "2026-12-21T21:48:37+00:00"
+  },
+  {
+   "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+   "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+   "source": "BleepingComputer",
+   "date": "2026-12-21T21:02:55+00:00"
+  },
+  {
+   "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+   "link": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
+   "source": "Dark Reading",
+   "date": "2026-12-21T19:31:58+00:00"
+  },
+  {
+   "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
    "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
    "source": "BleepingComputer",
    "date": "2026-12-21T19:02:59+00:00"
@@ -71,8 +101,8 @@
    "date": "2026-12-21T15:27:39+00:00"
   },
   {
-   "title": "Coinbase data breach exposes customer KYC verification information",
-   "link": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+   "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+   "link": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
    "source": "BleepingComputer",
    "date": "2026-12-21T15:26:55+00:00"
   },
@@ -113,22 +143,10 @@
    "date": "2026-12-21T13:10:55+00:00"
   },
   {
-   "title": "Nestl\u00e9 data breach exposed information of 1 million accounts",
-   "link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
-   "source": "BleepingComputer",
-   "date": "2026-12-21T12:56:24+00:00"
-  },
-  {
    "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
    "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
    "source": "The Hacker News",
    "date": "2026-12-21T12:29:54+00:00"
-  },
-  {
-   "title": "European railway operator Eurostar discloses data breach",
-   "link": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
-   "source": "BleepingComputer",
-   "date": "2026-12-21T11:38:02+00:00"
   },
   {
    "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
@@ -149,22 +167,10 @@
    "date": "2026-12-21T11:14:11+00:00"
   },
   {
-   "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
-   "link": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
-   "source": "Dark Reading",
-   "date": "2026-12-21T11:05:15+00:00"
-  },
-  {
    "title": "British Tax Agency Data Breach Impacts 8.5 Million",
    "link": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
    "source": "SecurityWeek",
    "date": "2026-12-21T10:40:10+00:00"
-  },
-  {
-   "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
-   "source": "Dark Reading",
-   "date": "2026-12-18T21:36:22+00:00"
   },
   {
    "title": "Accelerating the transition to stronger cryptography",
@@ -189,12 +195,6 @@
    "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
    "source": "Krebs on Security",
    "date": "2026-12-16T03:00:29+00:00"
-  },
-  {
-   "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
-   "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-   "source": "Krebs on Security",
-   "date": "2026-12-11T13:07:34+00:00"
   }
  ],
  "errors": {}
