@@ -1,21 +1,51 @@
 {
- "updated": "2026-12-22T16:54:27.635356+00:00",
+ "updated": "2026-12-22T22:05:54.099373+00:00",
  "m365": {
   "status": "Available",
-  "checked": "2026-12-22T16:54:27.746849+00:00",
+  "checked": "2026-12-22T22:05:54.167444+00:00",
   "link": "https://status.cloud.microsoft/"
  },
  "aws": {
   "status": "2 open events",
   "link": "https://health.aws.amazon.com/health/status",
-  "checked": "2026-12-22T16:54:27.635356+00:00"
+  "checked": "2026-12-22T22:05:54.099373+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
-  "checked": "2026-12-22T16:54:27.635356+00:00"
+  "checked": "2026-12-22T22:05:54.099373+00:00"
  },
  "items": [
+  {
+   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+   "source": "BleepingComputer",
+   "date": "2026-12-22T21:25:12+00:00"
+  },
+  {
+   "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+   "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+   "source": "Dark Reading",
+   "date": "2026-12-22T19:22:06+00:00"
+  },
+  {
+   "title": "German police investigate teen behind AI-built Prime Market drug platform",
+   "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+   "source": "BleepingComputer",
+   "date": "2026-12-22T18:50:58+00:00"
+  },
+  {
+   "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+   "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+   "source": "The Hacker News",
+   "date": "2026-12-22T17:42:41+00:00"
+  },
+  {
+   "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+   "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+   "source": "The Hacker News",
+   "date": "2026-12-22T17:31:20+00:00"
+  },
   {
    "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
    "link": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
@@ -83,6 +113,12 @@
    "date": "2026-12-22T12:01:04+00:00"
   },
   {
+   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "source": "CISA",
+   "date": "2026-12-22T12:00:00+00:00"
+  },
+  {
    "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
    "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
    "source": "The Hacker News",
@@ -95,34 +131,10 @@
    "date": "2026-12-22T11:11:31+00:00"
   },
   {
-   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-22T10:05:05+00:00"
-  },
-  {
-   "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
-   "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
-   "source": "BleepingComputer",
-   "date": "2026-12-22T09:01:11+00:00"
-  },
-  {
    "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
    "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
    "source": "The Hacker News",
    "date": "2026-12-22T08:51:20+00:00"
-  },
-  {
-   "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
-   "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-   "source": "The Hacker News",
-   "date": "2026-12-22T07:33:08+00:00"
-  },
-  {
-   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-   "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-   "source": "The Hacker News",
-   "date": "2026-12-22T02:39:40+00:00"
   },
   {
    "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
@@ -131,7 +143,7 @@
    "date": "2026-12-22T02:00:00+00:00"
   },
   {
-   "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
+   "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
    "link": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
    "source": "Dark Reading",
    "date": "2026-12-21T23:18:38+00:00"
@@ -173,22 +185,10 @@
    "date": "2026-12-21T14:00:24+00:00"
   },
   {
-   "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
-   "link": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
-   "source": "Dark Reading",
-   "date": "2026-12-21T11:30:35+00:00"
-  },
-  {
    "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
    "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
    "source": "CISA",
    "date": "2026-12-18T12:00:00+00:00"
-  },
-  {
-   "title": "Inductive Automation Ignition",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
-   "source": "CISA",
-   "date": "2026-12-17T12:00:00+00:00"
   },
   {
    "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
