@@ -1,21 +1,63 @@
 {
- "updated": "2026-12-22T01:33:06.693613+00:00",
+ "updated": "2026-12-22T09:03:19.485450+00:00",
  "m365": {
   "status": "Available",
-  "checked": "2026-12-22T01:33:06.717936+00:00",
+  "checked": "2026-12-22T09:03:19.969741+00:00",
   "link": "https://status.cloud.microsoft/"
  },
  "aws": {
   "status": "2 open events",
   "link": "https://health.aws.amazon.com/health/status",
-  "checked": "2026-12-22T01:33:06.693613+00:00"
+  "checked": "2026-12-22T09:03:19.485450+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
-  "checked": "2026-12-22T01:33:06.693613+00:00"
+  "checked": "2026-12-22T09:03:19.485450+00:00"
  },
  "items": [
+  {
+   "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
+   "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+   "source": "BleepingComputer",
+   "date": "2026-12-22T09:01:11+00:00"
+  },
+  {
+   "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+   "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+   "source": "The Hacker News",
+   "date": "2026-12-22T07:33:08+00:00"
+  },
+  {
+   "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+   "link": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+   "source": "SecurityWeek",
+   "date": "2026-12-22T07:06:58+00:00"
+  },
+  {
+   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+   "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+   "source": "The Hacker News",
+   "date": "2026-12-22T02:39:40+00:00"
+  },
+  {
+   "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+   "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+   "source": "The Hacker News",
+   "date": "2026-12-22T02:28:11+00:00"
+  },
+  {
+   "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+   "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+   "source": "The Hacker News",
+   "date": "2026-12-22T02:26:28+00:00"
+  },
+  {
+   "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
+   "source": "Microsoft Security Blog",
+   "date": "2026-12-22T02:00:00+00:00"
+  },
   {
    "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
    "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
@@ -65,18 +107,6 @@
    "date": "2026-12-21T18:33:29+00:00"
   },
   {
-   "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-   "link": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-   "source": "The Hacker News",
-   "date": "2026-12-21T18:09:44+00:00"
-  },
-  {
-   "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-   "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-   "source": "The Hacker News",
-   "date": "2026-12-21T17:56:57+00:00"
-  },
-  {
    "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
    "link": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
    "source": "SecurityWeek",
@@ -107,18 +137,6 @@
    "date": "2026-12-21T15:26:55+00:00"
   },
   {
-   "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-   "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-   "source": "The Hacker News",
-   "date": "2026-12-21T15:10:41+00:00"
-  },
-  {
-   "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
-   "link": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
-   "source": "BleepingComputer",
-   "date": "2026-12-21T15:01:11+00:00"
-  },
-  {
    "title": "America's Cybersecurity Wake-Up Call",
    "link": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
    "source": "Dark Reading",
@@ -143,12 +161,6 @@
    "date": "2026-12-21T13:10:55+00:00"
   },
   {
-   "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-   "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-   "source": "The Hacker News",
-   "date": "2026-12-21T12:29:54+00:00"
-  },
-  {
    "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
    "link": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
    "source": "Dark Reading",
@@ -165,18 +177,6 @@
    "link": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
    "source": "Dark Reading",
    "date": "2026-12-21T11:14:11+00:00"
-  },
-  {
-   "title": "British Tax Agency Data Breach Impacts 8.5 Million",
-   "link": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
-   "source": "SecurityWeek",
-   "date": "2026-12-21T10:40:10+00:00"
-  },
-  {
-   "title": "Accelerating the transition to stronger cryptography",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
-   "source": "Microsoft Security Blog",
-   "date": "2026-12-18T17:00:00+00:00"
   },
   {
    "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
