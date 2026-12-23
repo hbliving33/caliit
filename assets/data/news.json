@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-23T17:55:45.949137+00:00",
+ "updated": "2026-12-23T23:08:51.396084+00:00",
  "m365": {
   "status": "Available",
-  "checked": "2026-12-23T17:55:46.136853+00:00",
+  "checked": "2026-12-23T23:08:51.647835+00:00",
   "link": "https://status.cloud.microsoft/"
  },
  "aws": {
   "status": "2 open events",
   "link": "https://health.aws.amazon.com/health/status",
-  "checked": "2026-12-23T17:55:45.949137+00:00"
+  "checked": "2026-12-23T23:08:51.396084+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
-  "checked": "2026-12-23T17:55:45.949137+00:00"
+  "checked": "2026-12-23T23:08:51.396084+00:00"
  },
  "items": [
   {
@@ -23,10 +23,46 @@
    "date": "2027-02-09T16:00:00+00:00"
   },
   {
+   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+   "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+   "source": "BleepingComputer",
+   "date": "2026-12-23T20:56:29+00:00"
+  },
+  {
+   "title": "Australian agencies pause online services over holidays to thwart hackers",
+   "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+   "source": "BleepingComputer",
+   "date": "2026-12-23T20:19:22+00:00"
+  },
+  {
+   "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+   "source": "Dark Reading",
+   "date": "2026-12-23T20:00:16+00:00"
+  },
+  {
+   "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+   "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+   "source": "The Hacker News",
+   "date": "2026-12-23T19:36:16+00:00"
+  },
+  {
+   "title": "W3C resets all account passwords after hackers breach its systems",
+   "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+   "source": "BleepingComputer",
+   "date": "2026-12-23T18:33:14+00:00"
+  },
+  {
    "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
    "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
    "source": "BleepingComputer",
    "date": "2026-12-23T17:40:49+00:00"
+  },
+  {
+   "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+   "link": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+   "source": "Dark Reading",
+   "date": "2026-12-23T17:05:31+00:00"
   },
   {
    "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
@@ -77,28 +113,16 @@
    "date": "2026-12-23T12:56:04+00:00"
   },
   {
-   "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-   "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-   "source": "The Hacker News",
-   "date": "2026-12-23T12:16:48+00:00"
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "source": "CISA",
+   "date": "2026-12-23T12:00:00+00:00"
   },
   {
    "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
    "link": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
    "source": "SecurityWeek",
    "date": "2026-12-23T11:49:58+00:00"
-  },
-  {
-   "title": "Financial services giant Voya discloses data breach affecting advisors",
-   "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-   "source": "BleepingComputer",
-   "date": "2026-12-23T10:40:05+00:00"
-  },
-  {
-   "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-23T09:34:17+00:00"
   },
   {
    "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
@@ -111,12 +135,6 @@
    "link": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
    "source": "SecurityWeek",
    "date": "2026-12-23T09:15:10+00:00"
-  },
-  {
-   "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-   "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
-   "source": "BleepingComputer",
-   "date": "2026-12-23T08:30:49+00:00"
   },
   {
    "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
@@ -167,28 +185,10 @@
    "date": "2026-12-22T12:00:00+00:00"
   },
   {
-   "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
-   "source": "Microsoft Security Blog",
-   "date": "2026-12-22T02:00:00+00:00"
-  },
-  {
-   "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
-   "link": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
-   "source": "Dark Reading",
-   "date": "2026-12-21T23:18:38+00:00"
-  },
-  {
    "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
    "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
    "source": "Krebs on Security",
    "date": "2026-12-21T23:05:56+00:00"
-  },
-  {
-   "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-   "source": "CISA",
-   "date": "2026-12-18T12:00:00+00:00"
   },
   {
    "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
