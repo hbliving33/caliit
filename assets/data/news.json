@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-24T03:23:45.351107+00:00",
+ "updated": "2026-12-24T11:38:05.162369+00:00",
  "m365": {
   "status": "Available",
-  "checked": "2026-12-24T03:23:45.519826+00:00",
+  "checked": "2026-12-24T11:38:05.462886+00:00",
   "link": "https://status.cloud.microsoft/"
  },
  "aws": {
   "status": "2 open events",
   "link": "https://health.aws.amazon.com/health/status",
-  "checked": "2026-12-24T03:23:45.351107+00:00"
+  "checked": "2026-12-24T11:38:05.162369+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
-  "checked": "2026-12-24T03:23:45.351107+00:00"
+  "checked": "2026-12-24T11:38:05.162369+00:00"
  },
  "items": [
   {
@@ -21,6 +21,54 @@
    "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
    "source": "Dark Reading",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+   "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+   "source": "BleepingComputer",
+   "date": "2026-12-24T10:50:25+00:00"
+  },
+  {
+   "title": "MongoDB warns of critical flaw enabling admin password resets",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+   "source": "BleepingComputer",
+   "date": "2026-12-24T09:49:51+00:00"
+  },
+  {
+   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+   "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+   "source": "The Hacker News",
+   "date": "2026-12-24T09:24:19+00:00"
+  },
+  {
+   "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+   "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+   "source": "The Hacker News",
+   "date": "2026-12-24T09:24:16+00:00"
+  },
+  {
+   "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+   "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+   "source": "SecurityWeek",
+   "date": "2026-12-24T08:59:53+00:00"
+  },
+  {
+   "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+   "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+   "source": "The Hacker News",
+   "date": "2026-12-24T06:32:03+00:00"
+  },
+  {
+   "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic\u2019s AI Scanner",
+   "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+   "source": "SecurityWeek",
+   "date": "2026-12-24T06:29:15+00:00"
+  },
+  {
+   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+   "source": "The Hacker News",
+   "date": "2026-12-24T05:48:28+00:00"
   },
   {
    "title": "Behind the prompts: What agentic attackers\u2019 own conversations reveal",
@@ -77,46 +125,10 @@
    "date": "2026-12-23T16:50:51+00:00"
   },
   {
-   "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-   "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-   "source": "The Hacker News",
-   "date": "2026-12-23T16:09:00+00:00"
-  },
-  {
-   "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-   "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-   "source": "The Hacker News",
-   "date": "2026-12-23T15:43:25+00:00"
-  },
-  {
-   "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-   "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-   "source": "The Hacker News",
-   "date": "2026-12-23T15:29:06+00:00"
-  },
-  {
-   "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-23T15:00:10+00:00"
-  },
-  {
-   "title": "Game marketplace itch.io discloses data breach affecting early users",
-   "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-   "source": "BleepingComputer",
-   "date": "2026-12-23T13:54:39+00:00"
-  },
-  {
    "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
    "link": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
    "source": "SecurityWeek",
    "date": "2026-12-23T13:49:52+00:00"
-  },
-  {
-   "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-   "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-   "source": "The Hacker News",
-   "date": "2026-12-23T12:56:04+00:00"
   },
   {
    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
@@ -143,12 +155,6 @@
    "date": "2026-12-23T09:15:10+00:00"
   },
   {
-   "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
-   "link": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
-   "source": "SecurityWeek",
-   "date": "2026-12-23T06:47:22+00:00"
-  },
-  {
    "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
    "source": "Microsoft Security Blog",
@@ -171,12 +177,6 @@
    "link": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
    "source": "Dark Reading",
    "date": "2026-12-22T21:30:16+00:00"
-  },
-  {
-   "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
-   "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
-   "source": "Dark Reading",
-   "date": "2026-12-22T19:22:06+00:00"
   },
   {
    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
