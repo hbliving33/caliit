@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-25T06:18:06.999792+00:00",
+ "updated": "2026-12-25T14:50:51.142471+00:00",
  "m365": {
   "status": "Available",
-  "checked": "2026-12-25T06:18:07.044417+00:00",
+  "checked": "2026-12-25T14:50:51.211916+00:00",
   "link": "https://status.cloud.microsoft/"
  },
  "aws": {
   "status": "2 open events",
   "link": "https://health.aws.amazon.com/health/status",
-  "checked": "2026-12-25T06:18:06.999792+00:00"
+  "checked": "2026-12-25T14:50:51.142471+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
-  "checked": "2026-12-25T06:18:06.999792+00:00"
+  "checked": "2026-12-25T14:50:51.142471+00:00"
  },
  "items": [
   {
@@ -21,6 +21,42 @@
    "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
    "source": "Dark Reading",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+   "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+   "source": "SecurityWeek",
+   "date": "2026-12-25T12:33:46+00:00"
+  },
+  {
+   "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+   "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+   "source": "The Hacker News",
+   "date": "2026-12-25T10:01:01+00:00"
+  },
+  {
+   "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+   "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+   "source": "The Hacker News",
+   "date": "2026-12-25T09:15:38+00:00"
+  },
+  {
+   "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+   "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+   "source": "The Hacker News",
+   "date": "2026-12-25T06:53:34+00:00"
+  },
+  {
+   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+   "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+   "source": "The Hacker News",
+   "date": "2026-12-25T06:09:38+00:00"
+  },
+  {
+   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+   "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+   "source": "The Hacker News",
+   "date": "2026-12-25T05:46:28+00:00"
   },
   {
    "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -39,18 +75,6 @@
    "link": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
    "source": "Dark Reading",
    "date": "2026-12-24T14:30:00+00:00"
-  },
-  {
-   "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-   "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-   "source": "The Hacker News",
-   "date": "2026-12-24T14:09:37+00:00"
-  },
-  {
-   "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-   "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-   "source": "The Hacker News",
-   "date": "2026-12-24T14:06:20+00:00"
   },
   {
    "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
@@ -101,28 +125,10 @@
    "date": "2026-12-24T09:49:51+00:00"
   },
   {
-   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-   "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-   "source": "The Hacker News",
-   "date": "2026-12-24T09:24:19+00:00"
-  },
-  {
-   "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-   "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-   "source": "The Hacker News",
-   "date": "2026-12-24T09:24:16+00:00"
-  },
-  {
    "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
    "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
    "source": "SecurityWeek",
    "date": "2026-12-24T08:59:53+00:00"
-  },
-  {
-   "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-   "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-   "source": "The Hacker News",
-   "date": "2026-12-24T06:32:03+00:00"
   },
   {
    "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic\u2019s AI Scanner",
@@ -159,12 +165,6 @@
    "link": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
    "source": "Dark Reading",
    "date": "2026-12-23T18:49:38+00:00"
-  },
-  {
-   "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
-   "link": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
-   "source": "SecurityWeek",
-   "date": "2026-12-23T13:49:52+00:00"
   },
   {
    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
