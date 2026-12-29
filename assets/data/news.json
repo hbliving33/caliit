@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-29T13:38:10.933077+00:00",
+ "updated": "2026-12-29T21:16:15.169708+00:00",
  "m365": {
   "status": "Available",
-  "checked": "2026-12-29T13:38:11.042833+00:00",
+  "checked": "2026-12-29T21:16:15.322029+00:00",
   "link": "https://status.cloud.microsoft/"
  },
  "aws": {
-  "status": "3 open events",
+  "status": "2 open events",
   "link": "https://health.aws.amazon.com/health/status",
-  "checked": "2026-12-29T13:38:10.933077+00:00"
+  "checked": "2026-12-29T21:16:15.169708+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
-  "checked": "2026-12-29T13:38:10.933077+00:00"
+  "checked": "2026-12-29T21:16:15.169708+00:00"
  },
  "items": [
   {
@@ -21,6 +21,72 @@
    "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
    "source": "Dark Reading",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-29T20:36:45+00:00"
+  },
+  {
+   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+   "source": "BleepingComputer",
+   "date": "2026-12-29T19:17:32+00:00"
+  },
+  {
+   "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+   "link": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+   "source": "SecurityWeek",
+   "date": "2026-12-29T17:58:28+00:00"
+  },
+  {
+   "title": "Wyoming declares state of emergency after flood of cyberattacks",
+   "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-29T16:32:43+00:00"
+  },
+  {
+   "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+   "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+   "source": "The Hacker News",
+   "date": "2026-12-29T16:11:48+00:00"
+  },
+  {
+   "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+   "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+   "source": "The Hacker News",
+   "date": "2026-12-29T16:11:45+00:00"
+  },
+  {
+   "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+   "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+   "source": "The Hacker News",
+   "date": "2026-12-29T16:07:53+00:00"
+  },
+  {
+   "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+   "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+   "source": "BleepingComputer",
+   "date": "2026-12-29T15:00:16+00:00"
+  },
+  {
+   "title": "Hidden Claude Code data collector used on less than 10% of users",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+   "source": "BleepingComputer",
+   "date": "2026-12-29T14:43:10+00:00"
+  },
+  {
+   "title": "3 AI Adoption Risks That Can Be Corrected \u2014 If You Act Now",
+   "link": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
+   "source": "Dark Reading",
+   "date": "2026-12-29T14:30:00+00:00"
+  },
+  {
+   "title": "Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention",
+   "link": "https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention",
+   "source": "Dark Reading",
+   "date": "2026-12-29T14:00:00+00:00"
   },
   {
    "title": "CISO Conversations: James Blake, CISO of CISOs",
@@ -59,16 +125,10 @@
    "date": "2026-12-29T12:15:11+00:00"
   },
   {
-   "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
-   "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-   "source": "The Hacker News",
-   "date": "2026-12-29T12:03:05+00:00"
-  },
-  {
-   "title": "Microsoft Defender fails to block malicious sites on iPhones",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
-   "source": "BleepingComputer",
-   "date": "2026-12-29T10:56:50+00:00"
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "source": "CISA",
+   "date": "2026-12-29T12:00:00+00:00"
   },
   {
    "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
@@ -83,52 +143,10 @@
    "date": "2026-12-29T10:25:43+00:00"
   },
   {
-   "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-29T09:16:32+00:00"
-  },
-  {
    "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
    "link": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
    "source": "SecurityWeek",
    "date": "2026-12-29T08:42:00+00:00"
-  },
-  {
-   "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
-   "link": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
-   "source": "SecurityWeek",
-   "date": "2026-12-29T08:22:46+00:00"
-  },
-  {
-   "title": "Citrix discloses breach, urges customers to rotate credentials",
-   "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-   "source": "BleepingComputer",
-   "date": "2026-12-29T08:14:58+00:00"
-  },
-  {
-   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-   "source": "The Hacker News",
-   "date": "2026-12-29T07:50:25+00:00"
-  },
-  {
-   "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-   "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-   "source": "The Hacker News",
-   "date": "2026-12-29T04:18:04+00:00"
-  },
-  {
-   "title": "Japan suspends some online services after My Number Portal breach",
-   "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-   "source": "BleepingComputer",
-   "date": "2026-12-28T22:51:08+00:00"
-  },
-  {
-   "title": "Blackboard confirms security breach behind global LMS outage",
-   "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-   "source": "BleepingComputer",
-   "date": "2026-12-28T21:37:41+00:00"
   },
   {
    "title": "A Tour of Hacktivism in the United States",
@@ -155,28 +173,10 @@
    "date": "2026-12-24T14:30:00+00:00"
   },
   {
-   "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
-   "link": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
-   "source": "Dark Reading",
-   "date": "2026-12-24T14:00:33+00:00"
-  },
-  {
-   "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
-   "link": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
-   "source": "Dark Reading",
-   "date": "2026-12-23T22:51:14+00:00"
-  },
-  {
    "title": "Behind the prompts: What agentic attackers\u2019 own conversations reveal",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
    "source": "Microsoft Security Blog",
    "date": "2026-12-23T22:22:29+00:00"
-  },
-  {
-   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-   "source": "CISA",
-   "date": "2026-12-23T12:00:00+00:00"
   },
   {
    "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
