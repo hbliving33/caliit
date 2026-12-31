@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-31T15:22:56.772473+00:00",
+ "updated": "2026-12-31T21:54:25.565381+00:00",
  "m365": {
   "status": "Available",
-  "checked": "2026-12-31T15:22:56.808593+00:00",
+  "checked": "2026-12-31T21:54:25.616334+00:00",
   "link": "https://status.cloud.microsoft/"
  },
  "aws": {
   "status": "2 open events",
   "link": "https://health.aws.amazon.com/health/status",
-  "checked": "2026-12-31T15:22:56.772473+00:00"
+  "checked": "2026-12-31T21:54:25.565381+00:00"
  },
  "wasabi": {
   "status": "Available",
   "link": "https://status.wasabi.com/",
-  "checked": "2026-12-31T15:22:56.772473+00:00"
+  "checked": "2026-12-31T21:54:25.565381+00:00"
  },
  "items": [
   {
@@ -21,6 +21,36 @@
    "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
    "source": "Dark Reading",
    "date": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+   "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-31T20:56:54+00:00"
+  },
+  {
+   "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+   "source": "Microsoft Security Blog",
+   "date": "2026-12-31T20:00:00+00:00"
+  },
+  {
+   "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+   "source": "BleepingComputer",
+   "date": "2026-12-31T16:14:11+00:00"
+  },
+  {
+   "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+   "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+   "source": "BleepingComputer",
+   "date": "2026-12-31T15:49:47+00:00"
+  },
+  {
+   "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+   "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+   "source": "The Hacker News",
+   "date": "2026-12-31T15:17:26+00:00"
   },
   {
    "title": "Zoho confirms data breach after hackers compromise employee accounts",
@@ -39,6 +69,12 @@
    "link": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
    "source": "Dark Reading",
    "date": "2026-12-31T14:00:00+00:00"
+  },
+  {
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "source": "CISA",
+   "date": "2026-12-31T12:00:00+00:00"
   },
   {
    "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
@@ -101,12 +137,6 @@
    "date": "2026-12-31T02:17:50+00:00"
   },
   {
-   "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-   "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-   "source": "The Hacker News",
-   "date": "2026-12-31T01:18:44+00:00"
-  },
-  {
    "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
    "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
    "source": "BleepingComputer",
@@ -125,28 +155,10 @@
    "date": "2026-12-30T17:34:33+00:00"
   },
   {
-   "title": "Princess Cruises phishing emails use real customer booking data",
-   "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
-   "source": "BleepingComputer",
-   "date": "2026-12-30T16:31:42+00:00"
-  },
-  {
-   "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
-   "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
-   "source": "BleepingComputer",
-   "date": "2026-12-30T15:26:18+00:00"
-  },
-  {
    "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
    "link": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
    "source": "Dark Reading",
    "date": "2026-12-30T14:00:00+00:00"
-  },
-  {
-   "title": "Apache Software Foundation discloses breach, resets credentials",
-   "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
-   "source": "BleepingComputer",
-   "date": "2026-12-30T13:58:29+00:00"
   },
   {
    "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
@@ -177,18 +189,6 @@
    "link": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
    "source": "Dark Reading",
    "date": "2026-12-29T14:30:00+00:00"
-  },
-  {
-   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-   "source": "CISA",
-   "date": "2026-12-29T12:00:00+00:00"
-  },
-  {
-   "title": "Behind the prompts: What agentic attackers\u2019 own conversations reveal",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
-   "source": "Microsoft Security Blog",
-   "date": "2026-12-23T22:22:29+00:00"
   },
   {
    "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
